@@ -25,7 +25,7 @@ const Task13_LazyLoad = () => {
     </div> */}
 
       <Suspense fallback={<h2>Loading page...</h2>}>
-      
+
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
