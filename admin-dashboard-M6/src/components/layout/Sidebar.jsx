@@ -21,7 +21,7 @@ const Sidebar = () => {
           <NavLink
             key={link.path}
             to={link.path}
-            end={link.path === "/"}
+            // end={link.path === "/"}
             className={({ isActive }) =>
               `px-4 py-3 rounded-lg transition ${
                 isActive

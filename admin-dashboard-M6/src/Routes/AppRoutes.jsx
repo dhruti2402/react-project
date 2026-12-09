@@ -3,6 +3,7 @@ import { lazy, Suspense } from "react";
 
 import MainLayout from "../components/layout/MainLayout";
 import Loader from "../components/common/Loader";
+
 const Dashboard = lazy(() => import("../pages/DashboardPage"))
 const Users = lazy(() => import("../pages/UsersPage"))
 const Products = lazy(() => import("../pages/ProductsPage"))
