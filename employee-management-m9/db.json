@@ -1,0 +1,67 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "John Smith",
+      "email": "john@example.com",
+      "department": "IT",
+      "position": "Frontend Developer",
+      "salary": 45000,
+      "status": "Active"
+    },
+    {
+      "name": "David Brown",
+      "email": "david@example.com",
+      "department": "Finance",
+      "position": "Accountant",
+      "salary": 4000,
+      "status": "Inactive",
+      "id": 3
+    },
+    {
+      "id": 4,
+      "name": "Emily Davis",
+      "email": "emily@example.com",
+      "department": "IT",
+      "position": "Backend Developer",
+      "salary": 50000,
+      "status": "Active"
+    },
+    {
+      "id": 5,
+      "name": "Michael Wilson",
+      "email": "michael@example.com",
+      "department": "Marketing",
+      "position": "Marketing Executive",
+      "salary": 35000,
+      "status": "Active"
+    },
+    {
+      "id": 6,
+      "name": "Olivia Taylor",
+      "email": "olivia@example.com",
+      "department": "HR",
+      "position": "Recruiter",
+      "salary": 38000,
+      "status": "Inactive"
+    },
+    {
+      "name": "James Anderson",
+      "email": "james@example.com",
+      "department": "IT",
+      "position": "UI Developer",
+      "salary": 42000,
+      "status": "Active",
+      "id": 7
+    },
+    {
+      "name": "Dhruti Radadiya",
+      "email": "dhrutiradadiya853@gmail.com",
+      "department": "IT",
+      "position": "intern",
+      "salary": 0,
+      "status": "Active",
+      "id": 8
+    }
+  ]
+}
